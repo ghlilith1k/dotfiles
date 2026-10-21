@@ -22,7 +22,7 @@ XF86MonBrightnessUp
 XF86MonBrightnessDown
    brightnessctl set 5%-
 
-super + q
+super + shift + q
    bspc node -c
 
 super + {Left,Right,Up,Down}
@@ -43,5 +43,5 @@ super + shift + {1-9,0}
 super + shift + r
    bspc wm -r
 
-super + shift + q
+super + shift + e
    bspc quit

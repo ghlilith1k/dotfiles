@@ -1,34 +1,34 @@
-[colors.primary]
-foreground = "#999999"
-bright_foreground = "#d2b8ff"
+#[colors.primary]
+#foreground = "#999999"
+#bright_foreground = "#d2b8ff"
 
-[colors.cursor]
-text = "#000000"
-cursor = "#d2b8ff"
+#[colors.cursor]
+#text = "#000000"
+#cursor = "#d2b8ff"
 
-[colors.selection]
-text = "#999999"
-background = "#d2b8ff"
+#[colors.selection]
+#text = "#999999"
+#background = "#d2b8ff"
 
-[colors.normal]
-black   = "#000000"
-red     = "#d2b8ff"
-green   = "#d2b8ff"
-yellow  = "#d2b8ff"
-blue    = "#d2b8ff"
-magenta = "#d2b8ff"
-cyan    = "#d2b8ff"
-white   = "#999999"
+#[colors.normal]
+#black   = "#000000"
+#red     = "#d2b8ff"
+#green   = "#d2b8ff"
+#yellow  = "#d2b8ff"
+#blue    = "#d2b8ff"
+#magenta = "#d2b8ff"
+#cyan    = "#d2b8ff"
+#white   = "#999999"
 
-[colors.bright]
-black   = "#d2b8ff"
-red     = "#d2b8ff"
-green   = "#d2b8ff"
-yellow  = "#d2b8ff"
-blue    = "#d2b8ff"
-magenta = "#d2b8ff"
-cyan    = "#d2b8ff"
-white   = "#d2b8ff"
+#[colors.bright]
+#black   = "#d2b8ff"
+#red     = "#d2b8ff"
+#green   = "#d2b8ff"
+#yellow  = "#d2b8ff"
+#blue    = "#d2b8ff"
+#magenta = "#d2b8ff"
+#cyan    = "#d2b8ff"
+#white   = "#d2b8ff"
 
 [font]
 normal = { family = "JetBrains Mono", style = "Regular" }
@@ -36,7 +36,7 @@ bold = { family = "JetBrains Mono", style = "Bold" }
 italic = { family = "JetBrains Mono", style = "Italic" }
 bold_italic = { family = "JetBrains Mono", style = "Bold Italic" }
 
-size = 20.0
+size = 15.0
 
 [terminal.shell]
 program = "/bin/bash"
