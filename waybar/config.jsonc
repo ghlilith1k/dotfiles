@@ -1,0 +1,79 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 30,
+    "reload_style_on_change": true,
+
+    "modules-left": ["tray", "clock", "wireplumber", "network"],
+    "modules-center": ["niri/workspaces"],
+    "modules-right": ["cpu", "memory", "temperature", "battery"],
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 8
+    },
+
+    "clock": {
+        "interval": 1,
+        "format": "\udb82\udd54 {:%H:%M}",
+        "format-alt": "\udb80\udced {:%A, %d %B %Y}",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+            "mode": "month",
+            "format": {
+                "today": "<span color='#f38ba8'><b>{}</b></span>"
+            }
+        }
+    },
+
+    "wireplumber": {
+        "format": "{icon} {volume}%",
+        "format-muted": "\udb81\udd81 muted",
+        "format-icons": ["\udb81\udd7f", "\udb81\udd80", "\udb81\udd7e"],
+        "scroll-step": 5,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+    },
+
+    "network": {
+        "interval": 1,
+        "format-wifi": "\udb81\udda9 {essid}",
+        "format-ethernet": "\udb80\ude00 {ipaddr}",
+        "format-disconnected": "\udb81\uddaa off",
+        "tooltip-format": "{ifname} via {gwaddr}"
+    },
+
+    "niri/workspaces": {
+        "format": "{index}"
+    },
+
+    "cpu": {
+        "interval": 1,
+        "format": "\udb80\udf5b {usage}%"
+    },
+
+    "memory": {
+        "interval": 1,
+        "format": "\udb81\ude1a {percentage}%",
+        "tooltip-format": "{used:0.1f}G / {total:0.1f}G"
+    },
+
+    "temperature": {
+        "interval": 1,
+        "thermal-zone": 2,
+        "critical-threshold": 80,
+        "format": "\udb81\udd0f {temperatureC}°C",
+        "format-critical": "\udb81\udd0f {temperatureC}°C !"
+    },
+
+    "battery": {
+        "interval": 1,
+        "states": { "warning": 30, "critical": 15 },
+        "format": "{icon} {capacity}%",
+        "format-charging": "\udb80\udc84 {capacity}%",
+        "format-plugged": "\udb81\udea5 {capacity}%",
+        "format-icons": [
+            "\udb80\udc7a", "\udb80\udc7b", "\udb80\udc7c", "\udb80\udc7d", "\udb80\udc7e",
+            "\udb80\udc7f", "\udb80\udc80", "\udb80\udc81", "\udb80\udc82", "\udb80\udc79"
+        ]
+    }
+}

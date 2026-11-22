@@ -1,0 +1,78 @@
+@define-color rust #d9987a;
+@define-color rust_dim #9a6a50;
+
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    color: @rust;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.6);
+}
+
+window#waybar {
+    background: transparent;
+}
+
+/* shared look for every module */
+#clock,
+#cpu,
+#memory,
+#temperature,
+#network,
+#wireplumber,
+#battery {
+    padding: 0 10px;
+    margin: 4px 2px;
+    background: transparent;
+}
+
+/* states */
+#wireplumber.muted,
+#network.disconnected {
+    color: @rust_dim;
+}
+
+#temperature.critical,
+#battery.critical:not(.charging) {
+    color: #f38ba8;
+}
+
+/* niri workspaces */
+#workspaces {
+    margin: 4px 2px;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    margin: 0 2px;
+    background: transparent;
+    color: @rust_dim;
+}
+
+#workspaces button:hover {
+    background: rgba(217, 152, 122, 0.15);
+    color: @rust;
+}
+
+#workspaces button.active {
+    background: transparent;
+    color: @rust;
+    border-bottom: 2px solid @rust;
+}
+
+#workspaces button.urgent {
+    background: transparent;
+    color: #f38ba8;
+}
+
+tooltip {
+    background: rgba(30, 30, 46, 0.95);
+    border-radius: 6px;
+}
+
+tooltip label {
+    color: @rust;
+    text-shadow: none;
+}
