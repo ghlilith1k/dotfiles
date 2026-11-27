@@ -112,7 +112,7 @@ input {
 // https://niri-wm.github.io/niri/Configuration:-Layout
 layout {
     // Set gaps around windows in logical pixels.
-    gaps 8
+    gaps 4
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
@@ -160,7 +160,7 @@ layout {
         // off
 
         // How many logical pixels the ring extends out from the windows.
-        width 2
+        width 1
 
         // Colors can be set in a variety of ways:
         // - CSS named colors: "red"
@@ -272,6 +272,7 @@ layout {
 spawn-at-startup "waybar"
 spawn-sh-at-startup "gentoo-pipewire-launcher"
 spawn-sh-at-startup "swaybg -i ~/.config/niri/wallpapers/gentoo.png -m stretch"
+spawn-sh-at-startup "alacritty -e bash -c 'neofetch;exec bash'"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
@@ -328,6 +329,14 @@ window-rule {
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"
     open-floating true
+}
+
+window-rule {
+    match app-id="^Alacritty$"
+
+    background-effect {
+	blur true
+    }
 }
 
 // Example: block out two password managers from screen capture.
