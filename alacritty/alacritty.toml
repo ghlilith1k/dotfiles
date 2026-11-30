@@ -1,34 +1,34 @@
 [colors.primary]
 foreground = "#999999"
-bright_foreground = "#d9987a"
+bright_foreground = "#ffffff"
 
 [colors.cursor]
 text = "#000000"
-cursor = "#d9987a"
+cursor = "#ffffff"
 
 [colors.selection]
 text = "#999999"
-background = "#d9987a"
+background = "#ffffff"
 
 [colors.normal]
 black   = "#000000"
-red     = "#d9987a"
-green   = "#d9987a"
-yellow  = "#d9987a"
-blue    = "#d9987a"
-magenta = "#d9987a"
-cyan    = "#d9987a"
+red     = "#ffffff"
+green   = "#ffffff"
+yellow  = "#ffffff"
+blue    = "#ffffff"
+magenta = "#ffffff"
+cyan    = "#ffffff"
 white   = "#999999"
 
 [colors.bright]
-black   = "#d9987a"
-red     = "#d9987a"
-green   = "#d9987a"
-yellow  = "#d9987a"
-blue    = "#d9987a"
-magenta = "#d9987a"
-cyan    = "#d9987a"
-white   = "#d9987a"
+black   = "#ffffff"
+red     = "#ffffff"
+green   = "#ffffff"
+yellow  = "#ffffff"
+blue    = "#ffffff"
+magenta = "#ffffff"
+cyan    = "#ffffff"
+white   = "#ffffff"
 
 [font]
 normal = { family = "JetBrains Mono", style = "Regular" }
